@@ -1,15 +1,14 @@
 {
-    "version": "2.18.47",
+    "version": "2.18.48",
     "released": "2026-11-30",
-    "asset": "lexola_v2.18.47.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.47/lexola_v2.18.47.rbz",
-    "size": 168424622,
-    "md5": "F30A8253A179BFF9BD4192C194D9FA75",
+    "asset": "lexola_v2.18.48.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.48/lexola_v2.18.48.rbz",
+    "size": 168426089,
+    "md5": "5BFCAD620B438069A6F7C0F51A559735",
     "entries": 1106,
-    "commit": "3d24e9e",
+    "commit": "b778e1c",
     "changes": [
-        "Worktop: a typed Custom thickness now applies when you press Enter; the list is 8-40 mm plus Custom",
-        "Splashbacks stay 20 mm thick at any worktop thickness; waterfalls still follow the worktop",
-        "Plan View: units drawn with Draw Frame are measured where they stand, not across the screen"
+        "Corner unit V3: round vent holes (two 70 mm holes with covers) are now available and are the default; Square stays selectable",
+        "Corner unit V3: a Square vent built from the unit builder now gets its hole at the size you set"
     ]
 }
