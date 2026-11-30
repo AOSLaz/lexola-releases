@@ -1,14 +1,13 @@
 {
-    "version": "2.18.48",
+    "version": "2.18.49",
     "released": "2026-11-30",
-    "asset": "lexola_v2.18.48.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.48/lexola_v2.18.48.rbz",
-    "size": 168426089,
-    "md5": "5BFCAD620B438069A6F7C0F51A559735",
+    "asset": "lexola_v2.18.49.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.49/lexola_v2.18.49.rbz",
+    "size": 168427673,
+    "md5": "D8E5FCAF903CE8A5370C151CD467A1A6",
     "entries": 1106,
-    "commit": "b778e1c",
+    "commit": "6e08a03",
     "changes": [
-        "Corner unit V3: round vent holes (two 70 mm holes with covers) are now available and are the default; Square stays selectable",
-        "Corner unit V3: a Square vent built from the unit builder now gets its hole at the size you set"
+        "Bar unit: Smooth Ends now in the builder window; every box unit gets a Back option (Smooth or T-slots)"
     ]
 }
