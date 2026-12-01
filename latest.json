@@ -1,13 +1,17 @@
 {
-    "version": "2.18.51",
+    "version": "2.18.53",
     "released": "2026-12-01",
-    "asset": "lexola_v2.18.51.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.51/lexola_v2.18.51.rbz",
-    "size": 168433012,
-    "md5": "E5E2F245372B60396CC358021DEE5D2D",
+    "asset": "lexola_v2.18.53.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.53/lexola_v2.18.53.rbz",
+    "size": 168436244,
+    "md5": "321BF89D4151DEDFB537983963C6EE29",
     "entries": 1106,
-    "commit": "0608ba3",
+    "commit": "6c4ee4e",
     "changes": [
-        "Kitchen Builder window: every row on one line (Corner Front rows, square vent size row), Smooth reads T-slots | Smooth on every unit, Corner V3 door choices in the Front card"
+        "Corner unit V3: the two triangle floor panels are cut straight along the wall side",
+        "Corner unit V3: the shelf is listed at its real size, not its diagonal box",
+        "Reports: shaped panels (corner floors and shelves) are drawn in their real shape on the cut sheets",
+        "Plan view: every appliance is drawn as one simple outline, no more red bar in front of the BBQ",
+        "Plan view: the fridge shows its handle and the tap shows its spout"
     ]
 }
