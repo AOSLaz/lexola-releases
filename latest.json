@@ -1,17 +1,13 @@
 {
-    "version": "2.18.53",
-    "released": "2026-12-01",
-    "asset": "lexola_v2.18.53.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.53/lexola_v2.18.53.rbz",
-    "size": 168436244,
-    "md5": "321BF89D4151DEDFB537983963C6EE29",
+    "version": "2.18.55",
+    "released": "2026-12-02",
+    "asset": "lexola_v2.18.55.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.55/lexola_v2.18.55.rbz",
+    "size": 168448176,
+    "md5": "39541F8E90266D2DB9E351CDB901F637",
     "entries": 1106,
-    "commit": "6c4ee4e",
+    "commit": "8cd5574",
     "changes": [
-        "Corner unit V3: the two triangle floor panels are cut straight along the wall side",
-        "Corner unit V3: the shelf is listed at its real size, not its diagonal box",
-        "Reports: shaped panels (corner floors and shelves) are drawn in their real shape on the cut sheets",
-        "Plan view: every appliance is drawn as one simple outline, no more red bar in front of the BBQ",
-        "Plan view: the fridge shows its handle and the tap shows its spout"
+        "Kitchen Materials: centred window that stays open, clearer layout, bigger mood boards, Apply names what it applies to; wood picked like Dekton"
     ]
 }
