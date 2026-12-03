@@ -1,13 +1,13 @@
 {
-    "version": "2.18.55",
-    "released": "2026-12-02",
-    "asset": "lexola_v2.18.55.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.55/lexola_v2.18.55.rbz",
-    "size": 168448176,
-    "md5": "39541F8E90266D2DB9E351CDB901F637",
-    "entries": 1106,
-    "commit": "8cd5574",
+    "version": "2.18.56",
+    "released": "2026-12-03",
+    "asset": "lexola_v2.18.56.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.56/lexola_v2.18.56.rbz",
+    "size": 168543132,
+    "md5": "2DB880AC03FEA2C417B3B27FA8D14BD8",
+    "entries": 1107,
+    "commit": "d357ac1",
     "changes": [
-        "Kitchen Materials: centred window that stays open, clearer layout, bigger mood boards, Apply names what it applies to; wood picked like Dekton"
+        "Draw frame: Turn selected stays under the cursor; angle brackets can be added by hand; bars start at a rail's edge; Kitchen Materials follows Draw frame changes"
     ]
 }
