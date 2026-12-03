@@ -1,13 +1,13 @@
 {
-    "version": "2.18.56",
+    "version": "2.18.57",
     "released": "2026-12-03",
-    "asset": "lexola_v2.18.56.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.56/lexola_v2.18.56.rbz",
-    "size": 168543132,
-    "md5": "2DB880AC03FEA2C417B3B27FA8D14BD8",
+    "asset": "lexola_v2.18.57.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.57/lexola_v2.18.57.rbz",
+    "size": 168549598,
+    "md5": "FB29C746B735EA6DD60CC362939A9AC6",
     "entries": 1107,
-    "commit": "d357ac1",
+    "commit": "22da334",
     "changes": [
-        "Draw frame: Turn selected stays under the cursor; angle brackets can be added by hand; bars start at a rail's edge; Kitchen Materials follows Draw frame changes"
+        "Panels can have their own inside colour: the Panels tile in Kitchen Materials is cut on the diagonal, outside and inside; reports show outer / inner"
     ]
 }
