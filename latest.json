@@ -1,13 +1,13 @@
 {
-    "version": "2.18.57",
-    "released": "2026-12-03",
-    "asset": "lexola_v2.18.57.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.57/lexola_v2.18.57.rbz",
-    "size": 168549598,
-    "md5": "FB29C746B735EA6DD60CC362939A9AC6",
-    "entries": 1107,
-    "commit": "22da334",
+    "version": "2.18.58",
+    "released": "2026-12-04",
+    "asset": "lexola_v2.18.58.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.58/lexola_v2.18.58.rbz",
+    "size": 168572674,
+    "md5": "5A4D0D6E59247DCCD1AA419D315F97FF",
+    "entries": 1108,
+    "commit": "03fabdd",
     "changes": [
-        "Panels can have their own inside colour: the Panels tile in Kitchen Materials is cut on the diagonal, outside and inside; reports show outer / inner"
+        "POD: the lid now has two gas springs that open and close with it, on proper brackets bolted into the frame, and they appear in the parts list. Units are built faster."
     ]
 }
