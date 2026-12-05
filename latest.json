@@ -1,17 +1,13 @@
 {
-    "version": "2.18.60",
+    "version": "2.18.61",
     "released": "2026-12-05",
-    "asset": "lexola_v2.18.60.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.60/lexola_v2.18.60.rbz",
-    "size": 168721035,
-    "md5": "41B5DD3BAC1B705939C8FF6F254F2F53",
+    "asset": "lexola_v2.18.61.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.61/lexola_v2.18.61.rbz",
+    "size": 168726978,
+    "md5": "094B72EA44A189D1C425F1BEBACAD174",
     "entries": 1110,
-    "commit": "88d4158",
+    "commit": "0f4c13b",
     "changes": [
-        "Draw frame inside a unit: the bar belongs to that unit and follows it when you resize",
-        "A drawn bar across a panel or a door splits it in two; each new door has its own hinges and lip pull",
-        "The lip pull of a right-hinged door now sits on its free edge (Update Units fixes placed units)",
-        "From 2.18.59 (not released): the T-Matic connector is now the FATH 099G102, which fits the 40 mm slot",
-        "From 2.18.59: Draw frame can use T-Matic connectors, shows bracket parts as pictures, and lists its joints in the CSV"
+        "Draw frame: the window wakes the tool on any click; 40x80 angle bracket turns over (Tab or Turn bracket over); plan view shows angle brackets"
     ]
 }
