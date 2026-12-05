@@ -1,13 +1,15 @@
 {
-    "version": "2.18.58",
-    "released": "2026-12-04",
-    "asset": "lexola_v2.18.58.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.58/lexola_v2.18.58.rbz",
-    "size": 168572674,
-    "md5": "5A4D0D6E59247DCCD1AA419D315F97FF",
-    "entries": 1108,
-    "commit": "03fabdd",
+    "version": "2.18.60",
+    "released": "2026-12-05",
+    "asset": "lexola_v2.18.60.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.60/lexola_v2.18.60.rbz",
+    "size": 168721035,
+    "md5": "41B5DD3BAC1B705939C8FF6F254F2F53",
+    "entries": 1110,
+    "commit": "88d4158",
     "changes": [
-        "POD: the lid now has two gas springs that open and close with it, on proper brackets bolted into the frame, and they appear in the parts list. Units are built faster."
+        "Draw frame inside a unit: the bar belongs to that unit and follows it when you resize",
+        "A drawn bar across a panel or a door splits it in two; each new door has its own hinges and lip pull",
+        "The lip pull of a right-hinged door now sits on its free edge (Update Units fixes placed units)"
     ]
 }
