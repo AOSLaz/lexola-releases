@@ -1,13 +1,13 @@
 {
-    "version": "2.18.62",
+    "version": "2.18.63",
     "released": "2026-12-06",
-    "asset": "lexola_v2.18.62.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.62/lexola_v2.18.62.rbz",
-    "size": 168730417,
-    "md5": "E16EB9ED57E1BAEB96A479C1251FA485",
-    "entries": 1110,
-    "commit": "5bf6036",
+    "asset": "lexola_v2.18.63.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.63/lexola_v2.18.63.rbz",
+    "size": 168752847,
+    "md5": "6CD98C25E1F44B5B8EC95D8C1BF3A9C8",
+    "entries": 1111,
+    "commit": "99cab51",
     "changes": [
-        "Draw frame: a selected angle bracket turns over and stays selected; panels inside a built unit use its own profiles, refuse a bay its doors or panels fill, and follow its resize"
+        "Draw frame: end caps you place by hand in the Covers tab (priced in the order); a 40x80 bar gets a connector per core and covers both rails it meets; drawn bars follow a unit made shorter; POD gas spring drawn as one line on the plan"
     ]
 }
