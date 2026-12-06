@@ -1,13 +1,13 @@
 {
-    "version": "2.18.61",
-    "released": "2026-12-05",
-    "asset": "lexola_v2.18.61.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.61/lexola_v2.18.61.rbz",
-    "size": 168726978,
-    "md5": "094B72EA44A189D1C425F1BEBACAD174",
+    "version": "2.18.62",
+    "released": "2026-12-06",
+    "asset": "lexola_v2.18.62.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.62/lexola_v2.18.62.rbz",
+    "size": 168730417,
+    "md5": "E16EB9ED57E1BAEB96A479C1251FA485",
     "entries": 1110,
-    "commit": "0f4c13b",
+    "commit": "5bf6036",
     "changes": [
-        "Draw frame: the window wakes the tool on any click; 40x80 angle bracket turns over (Tab or Turn bracket over); plan view shows angle brackets"
+        "Draw frame: a selected angle bracket turns over and stays selected; panels inside a built unit use its own profiles, refuse a bay its doors or panels fill, and follow its resize"
     ]
 }
