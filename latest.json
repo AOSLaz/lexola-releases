@@ -1,13 +1,13 @@
 {
-    "version": "2.18.63",
-    "released": "2026-12-06",
-    "asset": "lexola_v2.18.63.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.63/lexola_v2.18.63.rbz",
-    "size": 168752847,
-    "md5": "6CD98C25E1F44B5B8EC95D8C1BF3A9C8",
+    "version": "2.18.64",
+    "released": "2026-12-07",
+    "asset": "lexola_v2.18.64.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.64/lexola_v2.18.64.rbz",
+    "size": 168753093,
+    "md5": "6BF250275335519FD7508E7135B24485",
     "entries": 1111,
-    "commit": "99cab51",
+    "commit": "15e839c",
     "changes": [
-        "Draw frame: end caps you place by hand in the Covers tab (priced in the order); a 40x80 bar gets a connector per core and covers both rails it meets; drawn bars follow a unit made shorter; POD gas spring drawn as one line on the plan"
+        "Draw frame: a bar started on a covered bar inside a built unit now starts on its face (it cut the bar before), and a cover strip there comes off with one click in the Covers tab"
     ]
 }
