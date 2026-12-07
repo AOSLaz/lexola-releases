@@ -1,13 +1,13 @@
 {
-    "version": "2.18.64",
+    "version": "2.18.66",
     "released": "2026-12-07",
-    "asset": "lexola_v2.18.64.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.64/lexola_v2.18.64.rbz",
-    "size": 168753093,
-    "md5": "6BF250275335519FD7508E7135B24485",
+    "asset": "lexola_v2.18.66.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.66/lexola_v2.18.66.rbz",
+    "size": 168755350,
+    "md5": "B09622B82F98AD31933509DDF487E4AC",
     "entries": 1111,
-    "commit": "15e839c",
+    "commit": "6c0b75f",
     "changes": [
-        "Draw frame: a bar started on a covered bar inside a built unit now starts on its face (it cut the bar before), and a cover strip there comes off with one click in the Covers tab"
+        "Draw frame: a frame drawn inside a built unit stays in place when you delete, move or draw a bar; a bar you move by hand keeps its new place; a click on another unit moves Draw frame there; a hand-added bracket a part now covers is removed and the window says so"
     ]
 }
