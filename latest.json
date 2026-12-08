@@ -1,13 +1,13 @@
 {
-    "version": "2.18.67",
+    "version": "2.18.68",
     "released": "2026-12-08",
-    "asset": "lexola_v2.18.67.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.67/lexola_v2.18.67.rbz",
-    "size": 168759891,
-    "md5": "F0D866DB997D5FBEF304CC30772F0F86",
+    "asset": "lexola_v2.18.68.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.68/lexola_v2.18.68.rbz",
+    "size": 168760948,
+    "md5": "38A517DE17DECF0B150C457E6BFEA893",
     "entries": 1111,
-    "commit": "11465f3",
+    "commit": "f19333e",
     "changes": [
-        "Draw frame: a chained bar now starts at the end of the bar before it and the corners join properly; a frame drawn on the 45-degree rails of the LCU-V3 corner is turned to match them; the Draw frame window is tidier: Turn and Flip sit on the selected profile and End run is at the bottom"
+        "Draw frame: the Covers tab shows the two slot covers as picture cards, Black and Frame colour, with part number and price; pick a card to choose the cover"
     ]
 }
