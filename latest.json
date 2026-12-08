@@ -1,13 +1,13 @@
 {
-    "version": "2.18.66",
-    "released": "2026-12-07",
-    "asset": "lexola_v2.18.66.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.66/lexola_v2.18.66.rbz",
-    "size": 168755350,
-    "md5": "B09622B82F98AD31933509DDF487E4AC",
+    "version": "2.18.67",
+    "released": "2026-12-08",
+    "asset": "lexola_v2.18.67.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.67/lexola_v2.18.67.rbz",
+    "size": 168759891,
+    "md5": "F0D866DB997D5FBEF304CC30772F0F86",
     "entries": 1111,
-    "commit": "6c0b75f",
+    "commit": "11465f3",
     "changes": [
-        "Draw frame: a frame drawn inside a built unit stays in place when you delete, move or draw a bar; a bar you move by hand keeps its new place; a click on another unit moves Draw frame there; a hand-added bracket a part now covers is removed and the window says so"
+        "Draw frame: a chained bar now starts at the end of the bar before it and the corners join properly; a frame drawn on the 45-degree rails of the LCU-V3 corner is turned to match them; the Draw frame window is tidier: Turn and Flip sit on the selected profile and End run is at the bottom"
     ]
 }
