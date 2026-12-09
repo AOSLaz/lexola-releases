@@ -1,13 +1,13 @@
 {
-    "version": "2.18.69",
-    "released": "2026-12-08",
-    "asset": "lexola_v2.18.69.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.69/lexola_v2.18.69.rbz",
-    "size": 168762015,
-    "md5": "CB4FF2B228A072B3687071528A36ED98",
+    "version": "2.18.70",
+    "released": "2026-12-09",
+    "asset": "lexola_v2.18.70.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.70/lexola_v2.18.70.rbz",
+    "size": 168771277,
+    "md5": "ABDC3477B0035D3D1F1427AD2E0CAC6A",
     "entries": 1111,
-    "commit": "0d06d14",
+    "commit": "fcbbb51",
     "changes": [
-        "The LEXOLA badge on every unit now uses the refined level 5 lettering (same size and place)"
+        "Draw frame: Tab, Alt and a typed length work on selected bars (Tab comes back after 4 presses), a Bar length row in the window, bars moved near another snap flush; clearer worktop plan labels; Plan View report saves into the chosen folder"
     ]
 }
