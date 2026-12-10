@@ -1,13 +1,16 @@
 {
-    "version": "2.18.70",
-    "released": "2026-12-09",
-    "asset": "lexola_v2.18.70.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.70/lexola_v2.18.70.rbz",
-    "size": 168771277,
-    "md5": "ABDC3477B0035D3D1F1427AD2E0CAC6A",
-    "entries": 1111,
-    "commit": "fcbbb51",
+    "version": "2.18.71",
+    "released": "2026-12-10",
+    "asset": "lexola_v2.18.71.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.71/lexola_v2.18.71.rbz",
+    "size": 168843019,
+    "md5": "6784FD54B66CC67C95F6928DD474CD84",
+    "entries": 1115,
+    "commit": "3ac2db3",
     "changes": [
-        "Draw frame: Tab, Alt and a typed length work on selected bars (Tab comes back after 4 presses), a Bar length row in the window, bars moved near another snap flush; clearer worktop plan labels; Plan View report saves into the chosen folder"
+        "Split front: a top drawer or panel over the doors or drawers on Base, High and Multi units, at 220, 250 or 300 mm, the height of the LBQ beside it, or your own height",
+        "Builder window: a new Top Section card, a cleaner Dimensions card, and Apply to N units carries the Top Section",
+        "Powder coating report: one PDF per kitchen for the coater, from the Export window",
+        "Custom units: castor legs (M12) per unit, and bars made or changed face their smooth side outward"
     ]
 }
