@@ -1,19 +1,14 @@
 {
-    "version": "2.18.84",
+    "version": "2.18.86",
     "released": "2026-12-15",
-    "asset": "lexola_v2.18.84.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.84/lexola_v2.18.84.rbz",
-    "size": 172778181,
-    "md5": "8E24580FD10DFA31519B445FEC603F80",
+    "asset": "lexola_v2.18.86.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.86/lexola_v2.18.86.rbz",
+    "size": 172776156,
+    "md5": "8DA1857EDB4733FAED99912C5BD61ADF",
     "entries": 1119,
-    "commit": "38a1f4b",
+    "commit": "579fd3a",
     "changes": [
-        "Fridges: the CABINEX SC-108FS bar fridge is in the list, and the HCK BC-90, HCK D-150 and CASO BBQ Cooler S-L now have real 3D models (the CASO in stainless, inside too); Show Fridge is on by default",
-        "Glass-door fridges all get one clearer, darker door glass; the HCK C2AF Double is now named HCK C2-AF Double; the HCK D-150 has its price",
-        "High units: a 4040 back post and a twin post (Back, Front or Slide), with a Twin Post row in the Builder window; a taller neighbour's top side rail and worktop are cut round the post",
-        "Panels: the inside face can have its own colour or material (out | IN switch in the Kitchen Builder), and Kitchen Materials follows the selected unit",
-        "Update Units gives older units the dropdowns they were missing (Shelf Framing, cut-out, vents, door look and more)",
-        "Report: the Appliances sheet shows all cut-outs side by side at one scale, with one order table; our own working notes are no longer printed on it",
-        "Draw frame: start cubes, panel notches and Swap profile; a mouse-drawn length counts from where the bar starts; a bar started on a unit's bar end stands on it; connectors never sit on a smooth face"
+        "Appliances: the HCK D-150 price and 3D model now reach everyone who updates, and the appliance list no longer carries our working notes",
+        "Appliances window: changes a new user saves are kept after a restart, and pressing Save in a window left open during an update no longer brings old values back"
     ]
 }
