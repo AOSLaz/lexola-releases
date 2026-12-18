@@ -1,14 +1,13 @@
 {
-    "version": "2.18.86",
-    "released": "2026-12-15",
-    "asset": "lexola_v2.18.86.rbz",
-    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.86/lexola_v2.18.86.rbz",
-    "size": 172776156,
-    "md5": "8DA1857EDB4733FAED99912C5BD61ADF",
+    "version": "2.18.87",
+    "released": "2026-12-18",
+    "asset": "lexola_v2.18.87.rbz",
+    "url": "https://github.com/AOSLaz/lexola-releases/releases/download/v2.18.87/lexola_v2.18.87.rbz",
+    "size": 172776399,
+    "md5": "661873490B940AD6BA766D973B71E13E",
     "entries": 1119,
-    "commit": "579fd3a",
+    "commit": "571db25",
     "changes": [
-        "Appliances: the HCK D-150 price and 3D model now reach everyone who updates, and the appliance list no longer carries our working notes",
-        "Appliances window: changes a new user saves are kept after a restart, and pressing Save in a window left open during an update no longer brings old values back"
+        "CASO fridge unit: the front opening and middle bar sit 10 mm lower and the fridge stays in place; units already placed need Update Units"
     ]
 }
